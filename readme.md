@@ -93,5 +93,3 @@ Home
 ## 📄 Licenza
 
 MIT Progetto didattico – libero utilizzo per scopi educativi.
-
-```

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prenota | Caffè Alchemico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Caffè Alchemico</a>
+      <button class="mobile-menu-btn">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="storia.html">La Nostra Storia</a></li>
+        <li><a href="menu.html">Menù</a></li>
+        <li><a href="eventi.html">Eventi</a></li>
+        <li><a href="prenota.html" class="active">Prenota</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section style="padding-top: 120px;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Prenota un Tavolo</h2>
+        <p>Riserva il tuo posto per una pausa tranquilla</p>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <div class="alert">
+            <strong>Grazie!</strong> La tua richiesta è stata registrata. Ti confermeremo la prenotazione via email entro 2 ore.
+          </div>
+          
+          <form id="prenotazione-form">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="nome">Nome *</label>
+                <input type="text" id="nome" name="nome" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="data">Data *</label>
+                <input type="date" id="data" name="data" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="ora">Ora *</label>
+                <select id="ora" name="ora" required>
+                  <option value="">Seleziona</option>
+                  <option value="08:00">08:00</option>
+                  <option value="09:00">09:00</option>
+                  <option value="10:00">10:00</option>
+                  <option value="11:00">11:00</option>
+                  <option value="12:00">12:00</option>
+                  <option value="15:00">15:00</option>
+                  <option value="16:00">16:00</option>
+                  <option value="17:00">17:00</option>
+                  <option value="18:00">18:00</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="persone">Numero di persone *</label>
+              <select id="persone" name="persone" required>
+                <option value="1">1 persona</option>
+                <option value="2" selected>2 persone</option>
+                <option value="3">3 persone</option>
+                <option value="4">4 persone</option>
+                <option value="5">5 persone</option>
+                <option value="6">6+ persone (specificare nei note)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="note">Note speciali</label>
+              <textarea id="note" name="note" rows="4" placeholder="Allergie, preferenze di tavolo, occasioni speciali..."></textarea>
+            </div>
+
+            <button type="submit" class="cta-button accent" style="width: 100%; border: none; cursor: pointer;">
+              Conferma Prenotazione
+            </button>
+          </form>
+        </div>
+
+        <div style="padding: var(--space-lg);">
+          <h3>Informazioni</h3>
+          <p style="margin-bottom: var(--space-md);">
+            <strong>Indirizzo:</strong><br>
+            Via Roma 42, 20121 Milano
+          </p>
+          
+          <p style="margin-bottom: var(--space-md);">
+            <strong>Orari:</strong><br>
+            Lun-Ven: 07:00 - 19:00<br>
+            Sab-Dom: 08:00 - 20:00
+          </p>
+          
+          <p style="margin-bottom: var(--space-md);">
+            <strong>Contatti:</strong><br>
+            info@caffeealchemico.it<br>
+            +39 02 1234567
+          </p>
+
+          <p style="font-size: 0.9rem; color: var(--color-muted); margin-top: var(--space-lg);">
+            * Per gruppi superiori a 6 persone o eventi privati, contattaci direttamente via email.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Caffè Alchemico</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

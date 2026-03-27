@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menù | Caffè Alchemico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Caffè Alchemico</a>
+      <button class="mobile-menu-btn">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="storia.html">La Nostra Storia</a></li>
+        <li><a href="menu.html" class="active">Menù</a></li>
+        <li><a href="eventi.html">Eventi</a></li>
+        <li><a href="prenota.html">Prenota</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section style="padding-top: 120px;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Menù Stagionale</h2>
+        <p>Ingredienti locali, ricette semplici, sapori autentici</p>
+      </div>
+
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">Tutto</button>
+        <button class="filter-btn" data-filter="caffe">Caffè</button>
+        <button class="filter-btn" data-filter="dolci">Dolci</button>
+        <button class="filter-btn" data-filter="brunch">Brunch</button>
+      </div>
+
+      <div class="grid-3">
+        <!-- Caffè -->
+        <div class="card menu-item caffe">
+          <h3>Espresso Alchemico</h3>
+          <p>Miscela signature, aroma intenso con note di cioccolato fondente</p>
+          <p class="price">€ 2.20</p>
+        </div>
+        
+        <div class="card menu-item caffe">
+          <h3>Cappuccino</h3>
+          <p>Doppio espresso, latte microfoam, cacao amaro spolverato</p>
+          <p class="price">€ 3.50</p>
+        </div>
+        
+        <div class="card menu-item caffe">
+          <h3>Filter Coffee</h3>
+          <p>Metodo V60, origine singola variabile settimanalmente</p>
+          <p class="price">€ 4.00</p>
+        </div>
+        
+        <div class="card menu-item caffe">
+          <h3>Caffè Freddo</h3>
+          <p>Cold brew 12 ore, ghiaccio, scorza di arancia</p>
+          <p class="price">€ 4.50</p>
+        </div>
+
+        <!-- Dolci -->
+        <div class="card menu-item dolci">
+          <h3>Croissant Burro</h3>
+          <p>Impasto 48 ore, farina tipo 0, burro francese</p>
+          <p class="price">€ 2.80</p>
+        </div>
+        
+        <div class="card menu-item dolci">
+          <h3>Torta Caprese</h3>
+          <p>Cioccolato fondente, mandorle, zucchero a velo</p>
+          <p class="price">€ 5.00</p>
+        </div>
+        
+        <div class="card menu-item dolci">
+          <h3>Cannolo Siciliano</h3>
+          <p>Ricotta di pecora, scorza d'arancia candita, pistacchio</p>
+          <p class="price">€ 3.50</p>
+        </div>
+
+        <!-- Brunch -->
+        <div class="card menu-item brunch">
+          <h3>Avocado Toast</h3>
+          <p>Pane sourdome, avocado schiacciato, semi di zucca, olio EVO</p>
+          <p class="price">€ 8.50</p>
+        </div>
+        
+        <div class="card menu-item brunch">
+          <h3>Pancakes</h3>
+          <p>Sciroppo d'acero, mirtilli freschi, burro salato</p>
+          <p class="price">€ 9.00</p>
+        </div>
+        
+        <div class="card menu-item brunch">
+          <h3>Uova Benedict</h3>
+          <p>Muffin inglese, prosciutto cotto, salsa olandaise</p>
+          <p class="price">€ 11.00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Caffè Alchemico</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
